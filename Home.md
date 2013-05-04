@@ -1,1 +1,0 @@
-![Clojure deps](https://github.com/Hendekagon/lein-clique/blob/master/examples/clojure-deps.svg)
