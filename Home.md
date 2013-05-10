@@ -4,3 +4,6 @@ Examples:
 * [Clojure deps by betweenness centrality](https://github.com/Hendekagon/lein-clique/wiki/images/clojure-betweenness-centrality.png)
 * [Lamina deps by in-degree](https://github.com/Hendekagon/lein-clique/wiki/images/lamina-in-degree-huge.png)
 
+The Lamina graph contains some duplicate subgraphs due to its use of a macro which imports symbols into a namespace.
+
+Graphs produced with Gephi, which didn't completely export the pngs properly.
