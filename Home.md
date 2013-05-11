@@ -6,4 +6,4 @@ Examples:
 
 The Lamina graph contains some duplicate subgraphs due to its use of a macro which imports symbols into a namespace.
 
-Graphs produced with Gephi, which didn't completely export the pngs properly.
+PNGs produced with Gephi, which didn't completely export them properly (some node labels missing).
